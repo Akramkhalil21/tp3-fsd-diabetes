@@ -1,0 +1,12 @@
+Variable,Description,Type,Unit_or_Categories,Possible_Values_or_Range,Missing_Pct,Role,Discrepancy_Notes
+age_years,Patient age,Numeric continuous,years,19 to 79,0.0,Useful,None
+sex,Biological sex,Categorical nominal,"Female, Male",2 categories,0.0,Useful,Recoded from 1/2
+bmi,Body mass index,Numeric continuous,kg/m^2,18.0 to 42.2,0.0,Useful,None
+avg_bp_mmhg,Average blood pressure,Numeric continuous,mmHg,62.0 to 133.0,0.0,Useful,None
+tc_serum,Total serum cholesterol,Numeric discrete,mg/dL,97 to 301,0.0,To monitor,Renamed from s1
+ldl,Low-density lipoproteins,Numeric continuous,mg/dL,41.6 to 242.4,0.0,To monitor,Renamed from s2
+hdl,High-density lipoproteins,Numeric continuous,mg/dL,22.0 to 99.0,0.0,Useful,Renamed from s3
+tch_ratio,Total cholesterol / HDL ratio,Numeric continuous,ratio,2.00 to 9.09,0.0,Useful,Renamed from s4
+ltg_triglycerides,Log serum triglycerides,Numeric continuous,log(mg/dL),3.26 to 6.11,0.0,Useful,Renamed from s5
+glu_serum,Blood sugar level,Numeric discrete,mg/dL,58 to 124,0.0,Useful,Renamed from s6
+disease_progression,Progression score 1 yr later,Numeric continuous,score,25 to 346,0.0,Useful (Target),Named target
